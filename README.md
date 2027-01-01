@@ -88,7 +88,7 @@ app.use(VueDaumPostcode, {
 | `hideEngBtn`           | `Boolean` | [Daum 우편번호, 생성자속성](http://postcode.map.daum.net/guide)에서 `hideEngBtn`.                                      | `false` |
 | `alwaysShowEngAddr`    | `Boolean` | [Daum 우편번호, 생성자속성](http://postcode.map.daum.net/guide)에서 `alwaysShowEngAddr`.                               | `false` |
 | `zonecodeOnly`         | `Boolean` | [Daum 우편번호, 생성자속성](http://postcode.map.daum.net/guide)에서 `zonecodeOnly`.                                    | `false` |
-| `noSubmitMode`         | `Boolean` | Submit Mode 비활성화시 사용. ([관련 이슈 링크](https://github.com/daumPostcode/QnA/issues/286))                        | `false` |
+| `noSubmitMode`         | `Boolean` | Submit Mode 비활성화시 사용. ([관련 이슈 링크](https://github.com/kakao-postcode/kakao-postcode-QnA/issues/286))                        | `false` |
 | `theme`                | `object`  | [Daum 우편번호, 생성자속성](http://postcode.map.daum.net/guide)에서 `theme`.                                           | `{}`    |
 
 ## Events
